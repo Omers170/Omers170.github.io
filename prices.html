@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>מחירון | Studio Bayit</title>
-  <meta name="description" content="מחירי כל המוצרים לפי מידה וצבע, כולל משלוח עד הבית.">
+  <title>Price List | Studio Bayit</title>
+  <meta name="description" content="Prices for every product by size and color, including free US shipping.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="siteHeader"></div>
   <main id="main" class="section section--top">
     <article class="container container--narrow doc">
-      <h1>מחירון</h1>
-      <p class="updated">עודכן לאחרונה: <span data-site="updated"></span></p>
+      <h1>Price List</h1>
+      <p class="updated">Last updated: <span data-site="updated"></span></p>
 
-      <div class="box">כל המחירים בשקלים, כוללים מע״מ כחוק ומשלוח עד הבית. אין עלויות נוספות בקופה. המחיר זהה לכל עיצוב: תמונה שלכם או רעיון שאנחנו מעצבים.</div>
+      <div class="box">All prices are in US dollars and include free shipping to the contiguous US. Sales tax, where applicable, is calculated at checkout. The price is the same whether you upload your own photo or we design from your idea.</div>
       <div id="priceTables"></div>
-      <p class="small muted">המחירים עשויים להשתנות מעת לעת. המחיר הקובע הוא המחיר שמופיע בעמוד המוצר ובאישור ההזמנה.</p>
+      <p class="small muted">Prices may change from time to time. The price shown on the product page when you place your order is the price you pay.</p>
 
     </article>
   </main>
@@ -28,6 +28,6 @@
   <script src="js/common.js"></script>
   <script>document.addEventListener("DOMContentLoaded",()=>{
     $("#priceTables").innerHTML=Object.entries(CATEGORIES).map(([k,n])=>{const ps=PRODUCTS.filter(p=>p.cat===k);if(!ps.length)return"";
-      return `<h2>${n}</h2><div class="table-wrap"><table><thead><tr><th>מוצר</th><th>אפשרות</th><th>מחיר</th></tr></thead><tbody>${ps.map(p=>p.variants.map((v,i)=>`<tr>${i===0?`<td rowspan="${p.variants.length}"><a href="product.html?id=${p.id}">${esc(p.name)}</a></td>`:""}<td>${p.optionTypes.map(t=>esc(v.opts[t])).join(" · ")}</td><td>${fmt(v.price)}</td></tr>`).join("")).join("")}</tbody></table></div>`}).join("");});</script>
+      return `<h2>${n}</h2><div class="table-wrap"><table><thead><tr><th>Product</th><th>Option</th><th>Price</th></tr></thead><tbody>${ps.map(p=>p.variants.map((v,i)=>`<tr>${i===0?`<td rowspan="${p.variants.length}"><a href="product.html?id=${p.id}">${esc(p.name)}</a></td>`:""}<td>${p.optionTypes.map(t=>esc(v.opts[t])).join(" · ")}</td><td>${fmt(v.price)}</td></tr>`).join("")).join("")}</tbody></table></div>`}).join("");});</script>
 </body>
 </html>

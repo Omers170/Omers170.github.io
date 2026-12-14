@@ -1,32 +1,32 @@
 /* =========================================================
-   פרטי העסק: ממלאים כאן פעם אחת, וזה מתעדכן בכל האתר
-   (כולל התקנון, מדיניות הפרטיות והצהרת הנגישות)
+   BUSINESS DETAILS: fill these in once and they update everywhere
+   (including Terms, Privacy Policy and Accessibility pages)
    ========================================================= */
 const SITE = {
   brand: "Studio Bayit",
-  legalName: "[שם העסק / שם בעל העסק]",
-  businessId: "[מספר עוסק / ח.פ]",
-  address: "[כתובת העסק]",
-  email: "[כתובת מייל לפניות]",
-  phoneDisplay: "[מספר טלפון]",
-  whatsapp: "972500000000",          // ← מספר וואטסאפ בפורמט בינלאומי, בלי 0 בהתחלה
-  accessibilityContact: "[שם רכז/ת הנגישות]",
-  updated: "14 בדצמבר 2026",
+  legalName: "[Legal business name]",
+  entity: "[e.g. a Delaware LLC]",
+  address: "[Business address]",
+  state: "[State of governing law]",
+  email: "[support@yourdomain.com]",
+  phoneDisplay: "[Phone number]",
+  whatsapp: "972500000000",          // ← WhatsApp number in international format, digits only
+  updated: "December 14, 2026",
 };
 
-/* ---------- סגנונות עיצוב ---------- */
+/* ---------- Design styles ---------- */
 const STYLES = {
-  natural:    { name: "טבעי",       filter: "saturate(.95) sepia(.08)",                       palette: ["#e8dccb", "#b5654a", "#8a9a82", "#d9b991", "#5f6b5a"] },
-  watercolor: { name: "צבעי מים",   filter: "saturate(.75) brightness(1.08) contrast(.88) blur(.4px)", palette: ["#f3ece4", "#9cb7c9", "#e3a6a1", "#c9d6b8", "#f0d9a7"] },
-  vintage:    { name: "וינטג׳",     filter: "sepia(.6) contrast(.95) saturate(.9)",          palette: ["#efe2c8", "#a6533a", "#3f5a5a", "#d6a45c", "#7a5b44"] },
-  minimal:    { name: "מינימליסטי", filter: "grayscale(1) contrast(1.15)",                    palette: ["#f4f1ec", "#2b2622", "#bdb3a8", "#e1d9cf", "#6b6058"] },
-  boho:       { name: "בוהו",       filter: "sepia(.3) saturate(1.2) hue-rotate(-8deg)",      palette: ["#f1e4d3", "#c9744f", "#e0b46a", "#8e5a46", "#a7a382"] },
-  pop:        { name: "פופ ארט",    filter: "saturate(2) contrast(1.3)",                      palette: ["#fff3d6", "#ff5a5f", "#2ec4b6", "#ffbe0b", "#3a86ff"] },
+  natural:    { name: "Natural",     filter: "saturate(.95) sepia(.08)",                               palette: ["#e8dccb", "#b5654a", "#8a9a82", "#d9b991", "#5f6b5a"] },
+  watercolor: { name: "Watercolor",  filter: "saturate(.75) brightness(1.08) contrast(.88) blur(.4px)", palette: ["#f3ece4", "#9cb7c9", "#e3a6a1", "#c9d6b8", "#f0d9a7"] },
+  vintage:    { name: "Vintage",     filter: "sepia(.6) contrast(.95) saturate(.9)",                  palette: ["#efe2c8", "#a6533a", "#3f5a5a", "#d6a45c", "#7a5b44"] },
+  minimal:    { name: "Minimal",     filter: "grayscale(1) contrast(1.15)",                            palette: ["#f4f1ec", "#2b2622", "#bdb3a8", "#e1d9cf", "#6b6058"] },
+  boho:       { name: "Boho",        filter: "sepia(.3) saturate(1.2) hue-rotate(-8deg)",              palette: ["#f1e4d3", "#c9744f", "#e0b46a", "#8e5a46", "#a7a382"] },
+  pop:        { name: "Pop Art",     filter: "saturate(2) contrast(1.3)",                              palette: ["#fff3d6", "#ff5a5f", "#2ec4b6", "#ffbe0b", "#3a86ff"] },
 };
 
-/* ---------- איזו תמונה לשער, ואיפה העיצוב יושב על תמונת ההדמיה ----------
-   cover = מספר תמונת השער, mock = תמונה לבנה להדמיה,
-   box = [x, y, רוחב, גובה] באחוזים מהתמונה, r = עיגול פינות */
+/* ---------- Cover photo, and where the design sits on the mockup photo ----------
+   cover = cover image number, mock = blank image for the preview,
+   box = [x, y, width, height] in % of the image, r = corner radius */
 const LOOKS = {
   478:   { cover: 4, mock: 4, box: [35, 36, 34, 43] },
   635:   { cover: 3, mock: 2, box: [23, 25, 46, 55] },
@@ -48,18 +48,18 @@ const LOOKS = {
   418:   { cover: 1, mock: 1, box: [35, 30, 33, 52] },
 };
 
-const OPTION_NAMES = { size: "מידה", color: "צבע", material: "חומר", finish: "סוג הדפסה" };
+const OPTION_NAMES = { size: "Size", color: "Color", material: "Material", finish: "Print type" };
 
-/* ---------- כלי עזר ---------- */
+/* ---------- Helpers ---------- */
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
-const fmt = (n) => `${n.toLocaleString("he-IL")} ₪`;
+const fmt = (n) => `$${n.toFixed(2)}`;
 const productById = (id) => PRODUCTS.find((p) => p.id === +id);
 const coverOf = (p) => p.images[(LOOKS[p.id]?.cover || 1) - 1] || p.images[0];
 const mockOf = (p) => { const l = LOOKS[p.id] || {}; return l.mockSrc || p.images[(l.mock || 1) - 1]; };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-/* ---------- עיצוב הדגמה מטקסט (עד שמחברים AI אמיתי) ---------- */
+/* ---------- Demo design from text (until a real AI service is connected) ---------- */
 function hash(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 function rng(seed) { return () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }; }
 function generatePattern(text, styleKey) {
@@ -82,37 +82,37 @@ function generatePattern(text, styleKey) {
   return c.toDataURL("image/jpeg", .9);
 }
 
-/* ---------- הדמיה: העיצוב על תמונת המוצר האמיתית ---------- */
+/* ---------- Preview: the design on the real product photo ---------- */
 function mockupHTML(p, designUrl, styleKey, filterOn) {
   const l = LOOKS[p.id] || { box: [20, 20, 60, 60] };
   const [x, y, w, h] = l.box;
   const f = filterOn ? STYLES[styleKey].filter : "none";
   return `<div class="mock">
-    <img src="${mockOf(p)}" alt="הדמיה של ${esc(p.name)} עם העיצוב שלכם">
+    <img src="${mockOf(p)}" alt="Preview of the ${esc(p.name)} with your design">
     <div class="mock__print" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;border-radius:${l.r || "2px"};background-image:url('${designUrl}');filter:${f}"></div>
   </div>`;
 }
 
-/* ---------- כותרת ותחתית משותפות ---------- */
+/* ---------- Shared header and footer ---------- */
 function renderChrome() {
   if (!$("#siteHeader") || !$("#siteFooter")) return;
   const here = location.pathname.split("/").pop() || "index.html";
   const link = (href, text) => `<a href="${href}" ${here === href ? 'aria-current="page"' : ""}>${text}</a>`;
   $("#siteHeader").innerHTML = `
-    <a class="skip" href="#main">דילוג לתוכן</a>
-    <div class="announce">משלוח חינם עד הבית · כלול במחיר · תצוגה מקדימה בחינם לכל עיצוב</div>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="announce">Free shipping on every order across the US · Free design preview</div>
     <header class="header">
       <div class="container header__inner">
-        <a href="index.html" class="logo" aria-label="${SITE.brand}, לדף הבית">Studio <span>Bayit</span></a>
-        <nav class="nav" id="nav" aria-label="ניווט ראשי">
-          ${link("index.html#shop", "המוצרים")}
-          ${link("index.html#how", "איך זה עובד")}
-          ${link("shipping.html", "משלוחים")}
-          ${link("prices.html", "מחירון")}
-          ${link("index.html#faq", "שאלות")}
+        <a href="index.html" class="logo" aria-label="${SITE.brand} home">Studio <span>Bayit</span></a>
+        <nav class="nav" id="nav" aria-label="Main">
+          ${link("index.html#shop", "Shop")}
+          ${link("index.html#how", "How it works")}
+          ${link("shipping.html", "Shipping")}
+          ${link("prices.html", "Prices")}
+          ${link("index.html#faq", "FAQ")}
         </nav>
-        <a href="index.html#shop" class="btn btn--small">לעצב עכשיו</a>
-        <button class="nav-toggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav">☰</button>
+        <a href="index.html#shop" class="btn btn--small">Start designing</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
       </div>
     </header>`;
   const tg = $(".nav-toggle");
@@ -124,24 +124,23 @@ function renderChrome() {
       <div class="container footer__grid">
         <div>
           <a href="index.html" class="logo">Studio <span>Bayit</span></a>
-          <p>מוצרים לבית בעיצוב אישי</p>
-          <p class="small">${esc(SITE.legalName)} · ${esc(SITE.businessId)}</p>
+          <p>Personalized home goods, printed on demand.</p>
         </div>
-        <div><h4>קנייה</h4>
-          <a href="index.html#shop">כל המוצרים</a><a href="prices.html">מחירון</a><a href="shipping.html">משלוחים וזמני אספקה</a><a href="returns.html">ביטולים והחזרות</a>
+        <div><h4>Shop</h4>
+          <a href="index.html#shop">All products</a><a href="prices.html">Price list</a><a href="shipping.html">Shipping &amp; delivery</a><a href="returns.html">Returns &amp; refunds</a>
         </div>
-        <div><h4>מידע</h4>
-          <a href="terms.html">תקנון האתר</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="index.html#faq">שאלות נפוצות</a>
+        <div><h4>Info</h4>
+          <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="accessibility.html">Accessibility</a><a href="index.html#faq">FAQ</a>
         </div>
-        <div><h4>יצירת קשר</h4>
-          <a href="https://wa.me/${SITE.whatsapp}" target="_blank" rel="noopener">וואטסאפ</a>
+        <div><h4>Contact</h4>
+          <a href="https://wa.me/${SITE.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>
           <span>${esc(SITE.email)}</span><span>${esc(SITE.phoneDisplay)}</span>
         </div>
       </div>
-      <div class="container footer__copy">© 2026 ${SITE.brand}. כל הזכויות שמורות.</div>
+      <div class="container footer__copy">© 2026 ${SITE.brand}. All rights reserved.</div>
     </footer>`;
 
-  // מילוי פרטי העסק בעמודים המשפטיים
+  // Fill business details on the policy pages
   $$("[data-site]").forEach((el) => { el.textContent = SITE[el.dataset.site]; });
 }
 

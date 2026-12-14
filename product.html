@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>מוצר | Studio Bayit</title>
+  <title>Product | Studio Bayit</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,59 +14,59 @@
 
   <main id="main" class="section section--top">
     <div class="container">
-      <nav class="crumbs" aria-label="מיקום באתר"><a href="index.html">דף הבית</a> / <a href="index.html#shop" id="crumbCat">מוצרים</a> / <span id="crumbName"></span></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#shop" id="crumbCat">Shop</a> / <span id="crumbName"></span></nav>
 
       <div class="pdp">
-        <!-- גלריה + הדמיה -->
+        <!-- Gallery + preview -->
         <div class="pdp__media">
           <div class="viewer" id="viewer" aria-live="polite"></div>
           <div class="thumbs" id="thumbs"></div>
         </div>
 
-        <!-- פרטים ועיצוב -->
+        <!-- Details + design -->
         <div class="pdp__info">
           <h1 id="pName" class="pdp__title"></h1>
-          <div class="pdp__price"><strong id="pPrice"></strong><span>כולל משלוח עד הבית</span></div>
+          <div class="pdp__price"><strong id="pPrice"></strong><span>Free US shipping</span></div>
           <p id="pDesc" class="pdp__desc"></p>
 
           <div id="pOptions"></div>
 
           <div class="field">
-            <span class="field__label">העיצוב שלכם</span>
+            <span class="field__label">Your design</span>
             <div class="mode" role="tablist">
-              <button class="mode__card active" data-mode="upload" role="tab" aria-selected="true"><span class="mode__icon">⬆</span><strong>העלאת תמונה</strong><small>JPG או PNG, חדה ומוארת</small></button>
-              <button class="mode__card" data-mode="idea" role="tab" aria-selected="false"><span class="mode__icon">✦</span><strong>יש לי רעיון</strong><small>תארו במילים ואנחנו ניצור</small></button>
+              <button class="mode__card active" data-mode="upload" role="tab" aria-selected="true"><span class="mode__icon">⬆</span><strong>Upload a photo</strong><small>JPG or PNG, sharp and bright</small></button>
+              <button class="mode__card" data-mode="idea" role="tab" aria-selected="false"><span class="mode__icon">✦</span><strong>I have an idea</strong><small>Describe it and we'll create it</small></button>
             </div>
             <div class="mode__panel" id="panelUpload">
-              <label class="upload"><input type="file" accept="image/*" id="fileInput"><span id="uploadLabel">לחצו לבחירת תמונה</span></label>
-              <p class="small muted">התמונה נשארת במכשיר שלכם ומשמשת רק לתצוגה המקדימה. היא לא נשלחת לשום מקום עד שתשלחו אותה בהזמנה.</p>
+              <label class="upload"><input type="file" accept="image/*" id="fileInput"><span id="uploadLabel">Click to choose a photo</span></label>
+              <p class="small muted">Your photo stays on your device and is only used for this preview. Nothing is uploaded until you send it with your order.</p>
             </div>
             <div class="mode__panel hidden" id="panelIdea">
-              <label class="sr-only" for="ideaInput">תיאור הרעיון</label>
-              <textarea id="ideaInput" rows="3" placeholder="לדוגמה: עלי זית ולימונים בגווני ירוק וצהוב רך"></textarea>
-              <button class="btn btn--small" id="ideaBtn">צרו עיצוב</button>
+              <label class="sr-only" for="ideaInput">Describe your idea</label>
+              <textarea id="ideaInput" rows="3" placeholder="e.g. olive branches and lemons in soft green and yellow"></textarea>
+              <button class="btn btn--small" id="ideaBtn">Create design</button>
             </div>
           </div>
 
           <div class="field">
-            <span class="field__label">סגנון</span>
+            <span class="field__label">Style</span>
             <div class="chips" id="styleChips"></div>
           </div>
 
           <div class="buy">
-            <div class="qty" aria-label="כמות">
-              <button id="qtyMinus" aria-label="הפחתת כמות">−</button>
+            <div class="qty" aria-label="Quantity">
+              <button id="qtyMinus" aria-label="Decrease quantity">−</button>
               <span id="qty" aria-live="polite">1</span>
-              <button id="qtyPlus" aria-label="הוספת כמות">+</button>
+              <button id="qtyPlus" aria-label="Increase quantity">+</button>
             </div>
-            <a class="btn btn--grow" id="orderBtn" target="_blank" rel="noopener">להזמנה בוואטסאפ</a>
+            <a class="btn btn--grow" id="orderBtn" target="_blank" rel="noopener">Order on WhatsApp</a>
           </div>
-          <p class="small muted">התצוגה המקדימה היא הדמיה. לפני ההדפסה נשלח לכם קובץ סופי לאישור. בהזמנה אתם מאשרים את <a href="terms.html">התקנון</a> ואת <a href="returns.html">מדיניות הביטולים</a>.</p>
+          <p class="small muted">The preview is a mockup. We'll send you a final proof to approve before printing. By ordering you agree to our <a href="terms.html">Terms</a> and <a href="returns.html">Returns policy</a>.</p>
 
           <div class="info">
-            <details open><summary>פרטי המוצר</summary><ul id="pFeatures"></ul></details>
-            <details><summary>משלוח וזמני אספקה</summary><p id="pShip"></p></details>
-            <details><summary>ביטולים והחזרות</summary><p>המוצר מיוצר במיוחד לפי העיצוב שלכם. אפשר לבטל בלי עלות עד שהייצור מתחיל. אם המוצר מגיע פגום, שבור או שונה מהקובץ שאישרתם, נדפיס אותו מחדש או נחזיר את הכסף. <a href="returns.html">למדיניות המלאה</a></p></details>
+            <details open><summary>Product details</summary><ul id="pFeatures"></ul></details>
+            <details><summary>Shipping &amp; delivery</summary><p id="pShip"></p></details>
+            <details><summary>Returns &amp; refunds</summary><p>This item is made to order with your design. You can cancel free of charge until production starts. If it arrives damaged, defective or different from the proof you approved, we'll reprint it or refund you. <a href="returns.html">Full policy</a></p></details>
           </div>
         </div>
       </div>
@@ -82,15 +82,15 @@
     const P = productById(new URLSearchParams(location.search).get("id")) || PRODUCTS[0];
     const state = { opts: { ...P.variants[0].opts }, style: "natural", mode: "upload", image: null, idea: "", qty: 1, view: "preview" };
 
-    document.title = `${P.name} בעיצוב אישי | ${SITE.brand}`;
+    document.title = `Custom ${P.name} | ${SITE.brand}`;
     $("#crumbCat").textContent = CATEGORIES[P.cat];
     $("#crumbName").textContent = P.name;
     $("#pName").textContent = P.name;
     $("#pDesc").textContent = P.desc;
     $("#pFeatures").innerHTML = P.features.map((f) => `<li>${esc(f)}</li>`).join("");
-    $("#pShip").innerHTML = `ייצור: עד ${Math.max(1, Math.ceil(P.prod_days) + 1)} ימי עסקים. משלוח לישראל: ${P.ship_days[0]}–${P.ship_days[1]} ימי עסקים, עם מספר מעקב. המשלוח כלול במחיר. <a href="shipping.html">לכל הפרטים</a>`;
+    $("#pShip").innerHTML = `Production: up to ${Math.max(1, Math.ceil(P.prod_days) + 1)} business days. Shipping: ${P.ship_days[0]}–${P.ship_days[1]} business days within the US, with tracking. Shipping is free. <a href="shipping.html">Full details</a>`;
 
-    /* ----- אפשרויות (מידה / צבע / חומר) ----- */
+    /* ----- Options (size / color / material) ----- */
     function valuesFor(type) { return [...new Set(P.variants.map((v) => v.opts[type]))]; }
     function currentVariant() { return P.variants.find((v) => P.optionTypes.every((t) => v.opts[t] === state.opts[t])); }
     function renderOptions() {
@@ -109,11 +109,11 @@
       }));
     }
 
-    /* ----- סגנונות ----- */
+    /* ----- Styles ----- */
     $("#styleChips").innerHTML = Object.entries(STYLES).map(([k, s]) => `<button class="chip" data-style="${k}">${s.name}</button>`).join("");
     $$("#styleChips .chip").forEach((c) => c.addEventListener("click", () => { state.style = c.dataset.style; state.view = "preview"; update(); }));
 
-    /* ----- תצוגה: הדמיה + תמונות המוצר ----- */
+    /* ----- Viewer: preview + product photos ----- */
     function design() {
       if (state.mode === "upload" && state.image) return { url: state.image, filter: true };
       return { url: generatePattern(state.mode === "idea" && state.idea ? state.idea : "studio-bayit-" + P.id, state.style), filter: false };
@@ -121,12 +121,12 @@
     function renderViewer() {
       if (state.view === "preview") {
         const d = design();
-        $("#viewer").innerHTML = mockupHTML(P, d.url, state.style, d.filter) + `<span class="viewer__tag">ההדמיה שלכם</span>`;
+        $("#viewer").innerHTML = mockupHTML(P, d.url, state.style, d.filter) + `<span class="viewer__tag">Your preview</span>`;
       } else {
-        $("#viewer").innerHTML = `<img src="${P.images[state.view]}" alt="${esc(P.name)}, תמונה ${state.view + 1}">`;
+        $("#viewer").innerHTML = `<img src="${P.images[state.view]}" alt="${esc(P.name)}, photo ${state.view + 1}">`;
       }
-      $("#thumbs").innerHTML = `<button class="thumb ${state.view === "preview" ? "active" : ""}" data-v="preview" aria-label="ההדמיה שלכם"><span>✦</span></button>` +
-        P.images.map((src, i) => `<button class="thumb ${state.view === i ? "active" : ""}" data-v="${i}" aria-label="תמונה ${i + 1}"><img src="${src}" alt=""></button>`).join("");
+      $("#thumbs").innerHTML = `<button class="thumb ${state.view === "preview" ? "active" : ""}" data-v="preview" aria-label="Your preview"><span>✦</span></button>` +
+        P.images.map((src, i) => `<button class="thumb ${state.view === i ? "active" : ""}" data-v="${i}" aria-label="Photo ${i + 1}"><img src="${src}" alt=""></button>`).join("");
       $$("#thumbs .thumb").forEach((t) => t.addEventListener("click", () => { state.view = t.dataset.v === "preview" ? "preview" : +t.dataset.v; renderViewer(); }));
     }
 
@@ -141,16 +141,16 @@
 
       const optText = P.optionTypes.map((t) => `${OPTION_NAMES[t] || t}: ${v.opts[t]}`).join(", ");
       const msg = [
-        `היי! אשמח להזמין מ-${SITE.brand}:`,
-        `מוצר: ${P.name}`, optText, `סגנון: ${STYLES[state.style].name}`, `כמות: ${state.qty}`,
-        state.mode === "idea" && state.idea ? `הרעיון שלי: ${state.idea}` : "את התמונה אצרף כאן בהודעה",
-        `מחיר כולל משלוח: ${fmt(total)}`,
-        `(קוד מוצר: ${P.id}-${v.vid})`,
+        `Hi! I'd like to order from ${SITE.brand}:`,
+        `Product: ${P.name}`, optText, `Style: ${STYLES[state.style].name}`, `Quantity: ${state.qty}`,
+        state.mode === "idea" && state.idea ? `My idea: ${state.idea}` : "I'll attach my photo in this chat",
+        `Total incl. shipping: ${fmt(total)}`,
+        `(Product code: ${P.id}-${v.vid})`,
       ].join("\n");
       $("#orderBtn").href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
     }
 
-    /* ----- אירועים ----- */
+    /* ----- Events ----- */
     $$(".mode__card").forEach((el) => el.addEventListener("click", () => {
       state.mode = el.dataset.mode; state.view = "preview";
       $$(".mode__card").forEach((c) => { c.classList.toggle("active", c === el); c.setAttribute("aria-selected", c === el); });
@@ -161,7 +161,7 @@
     $("#fileInput").addEventListener("change", (e) => {
       const file = e.target.files[0]; if (!file) return;
       const r = new FileReader();
-      r.onload = () => { state.image = r.result; state.view = "preview"; $("#uploadLabel").textContent = `✓ ${file.name}, לחצו להחלפה`; update(); };
+      r.onload = () => { state.image = r.result; state.view = "preview"; $("#uploadLabel").textContent = `✓ ${file.name} (click to change)`; update(); };
       r.readAsDataURL(file);
     });
     $("#ideaBtn").addEventListener("click", () => { state.idea = $("#ideaInput").value.trim(); state.view = "preview"; update(); });

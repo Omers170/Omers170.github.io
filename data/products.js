@@ -1,23 +1,22 @@
-/* נוצר אוטומטית מקטלוג Printify. שער: 3.7 ₪ לדולר, מקדם רווח: 1.6 */
-const CATEGORIES = {"mugs": "ספלים", "rugs": "שטיחים", "towels": "מגבות", "bedding": "מצעים", "pillows": "כריות", "blankets": "שמיכות", "more": "עוד לבית"};
+/* Generated from the Printify catalog (US market). Provisional pricing: (cost + US standard shipping) x 1.8, rounded up to .99 */
+const CATEGORIES = {"mugs": "Mugs", "rugs": "Rugs", "towels": "Towels", "bedding": "Bedding", "pillows": "Pillows", "blankets": "Blankets", "more": "More for home"};
 const PRODUCTS = [
  {
   "id": 478,
-  "name": "ספל קרמיקה קלאסי",
+  "name": "Classic Ceramic Mug",
   "cat": "mugs",
-  "preview": "mug",
-  "desc": "ספל קרמיקה לבן ומבריק עם הדפסה מסביב. בטוח למדיח ולמיקרוגל, ללא עופרת וללא BPA.",
+  "desc": "A glossy white ceramic mug with your design wrapped all the way around. Microwave and dishwasher safe.",
   "features": [
-   "קרמיקה לבנה עמידה",
-   "ידית C נוחה וגימור מבריק",
-   "בטוח למדיח כלים ולמיקרוגל",
-   "ללא עופרת וללא BPA"
+   "Durable white ceramic, glossy finish",
+   "Comfortable C-handle",
+   "Microwave and dishwasher safe",
+   "Lead and BPA free"
   ],
-  "provider": "Monster Digital",
-  "prod_days": 0.4,
+  "provider": "Printful",
+  "prod_days": 0.7,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -26,20 +25,20 @@ const PRODUCTS = [
    {
     "vid": 65216,
     "opts": {
-     "size": "330 מ״ל"
+     "size": "11 oz"
     },
-    "price": 129,
-    "cost_usd": 6.08,
-    "ship_usd": 15.59
+    "price": 22.99,
+    "cost_usd": 5.02,
+    "ship_usd": 7.29
    },
    {
     "vid": 104692,
     "opts": {
-     "size": "440 מ״ל"
+     "size": "15 oz"
     },
-    "price": 139,
-    "cost_usd": 6.73,
-    "ship_usd": 16.69
+    "price": 28.99,
+    "cost_usd": 6.57,
+    "ship_usd": 9.39
    }
   ],
   "images": [
@@ -49,25 +48,24 @@ const PRODUCTS = [
    "img/products/478-4.jpg",
    "img/products/478-5.jpg"
   ],
-  "from": 129
+  "from": 22.99
  },
  {
   "id": 635,
-  "name": "ספל עם פנים וידית צבעוניים",
+  "name": "Accent Color Mug",
   "cat": "mugs",
-  "preview": "mug",
-  "desc": "ספל קרמיקה לבן עם פנים וידית בצבע לבחירתכם, עם קונטרסט שמבליט את העיצוב.",
+  "desc": "White ceramic mug with a colored interior and handle that makes your design pop.",
   "features": [
-   "קרמיקה לבנה עם פנים וידית צבעוניים",
-   "8 צבעים לבחירה",
-   "גימור מבריק",
-   "ידית C נוחה"
+   "White ceramic with colored interior and handle",
+   "8 accent colors",
+   "Glossy finish",
+   "Comfortable C-handle"
   ],
-  "provider": "District Photo",
-  "prod_days": 1,
+  "provider": "SwiftPOD",
+  "prod_days": 1.2,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size",
@@ -75,191 +73,209 @@ const PRODUCTS = [
   ],
   "variants": [
    {
-    "vid": 108907,
-    "opts": {
-     "size": "330 מ״ל",
-     "color": "סגול"
-    },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
-   },
-   {
-    "vid": 72183,
-    "opts": {
-     "size": "330 מ״ל",
-     "color": "ורוד"
-    },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
-   },
-   {
     "vid": 72184,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "אדום"
+     "size": "11 oz",
+     "color": "Red"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
-    "vid": 72182,
+    "vid": 149513,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "כחול נייבי"
+     "size": "11 oz",
+     "color": "Maroon"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
-    "vid": 72180,
+    "vid": 113942,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "שחור"
+     "size": "11 oz",
+     "color": "Light Green"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
     "vid": 105888,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "תכלת"
+     "size": "11 oz",
+     "color": "Light Blue"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
+   },
+   {
+    "vid": 72180,
+    "opts": {
+     "size": "11 oz",
+     "color": "Black"
+    },
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
+   },
+   {
+    "vid": 72181,
+    "opts": {
+     "size": "11 oz",
+     "color": "Blue"
+    },
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
+   },
+   {
+    "vid": 72183,
+    "opts": {
+     "size": "11 oz",
+     "color": "Pink"
+    },
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
     "vid": 108906,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "כתום"
+     "size": "11 oz",
+     "color": "Orange"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
     "vid": 108908,
     "opts": {
-     "size": "330 מ״ל",
-     "color": "צהוב"
+     "size": "11 oz",
+     "color": "Yellow"
     },
-    "price": 139,
-    "cost_usd": 6.45,
-    "ship_usd": 16.69
+    "price": 24.99,
+    "cost_usd": 6.41,
+    "ship_usd": 7.29
    },
    {
-    "vid": 105885,
+    "vid": 113943,
     "opts": {
-     "size": "440 מ״ל",
-     "color": "כחול נייבי"
+     "size": "15 oz",
+     "color": "Light Green"
     },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
-   },
-   {
-    "vid": 108910,
-    "opts": {
-     "size": "440 מ״ל",
-     "color": "כתום"
-    },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
-   },
-   {
-    "vid": 108911,
-    "opts": {
-     "size": "440 מ״ל",
-     "color": "סגול"
-    },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
-   },
-   {
-    "vid": 108912,
-    "opts": {
-     "size": "440 מ״ל",
-     "color": "צהוב"
-    },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
-   },
-   {
-    "vid": 105889,
-    "opts": {
-     "size": "440 מ״ל",
-     "color": "תכלת"
-    },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
    },
    {
     "vid": 105886,
     "opts": {
-     "size": "440 מ״ל",
-     "color": "ורוד"
+     "size": "15 oz",
+     "color": "Pink"
     },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
+   },
+   {
+    "vid": 109354,
+    "opts": {
+     "size": "15 oz",
+     "color": "Blue"
+    },
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
+   },
+   {
+    "vid": 108912,
+    "opts": {
+     "size": "15 oz",
+     "color": "Yellow"
+    },
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
+   },
+   {
+    "vid": 149514,
+    "opts": {
+     "size": "15 oz",
+     "color": "Maroon"
+    },
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
    },
    {
     "vid": 105883,
     "opts": {
-     "size": "440 מ״ל",
-     "color": "שחור"
+     "size": "15 oz",
+     "color": "Black"
     },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
+   },
+   {
+    "vid": 105889,
+    "opts": {
+     "size": "15 oz",
+     "color": "Light Blue"
+    },
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
    },
    {
     "vid": 105887,
     "opts": {
-     "size": "440 מ״ל",
-     "color": "אדום"
+     "size": "15 oz",
+     "color": "Red"
     },
-    "price": 169,
-    "cost_usd": 8.6,
-    "ship_usd": 18.79
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
+   },
+   {
+    "vid": 108910,
+    "opts": {
+     "size": "15 oz",
+     "color": "Orange"
+    },
+    "price": 31.99,
+    "cost_usd": 8.06,
+    "ship_usd": 9.39
    }
   ],
   "images": [
    "img/products/635-1.jpg",
    "img/products/635-2.jpg",
    "img/products/635-3.jpg",
-   "img/products/635-4.jpg",
-   "img/products/635-5.jpg"
+   "img/products/635-4.jpg"
   ],
-  "from": 139
+  "from": 24.99
  },
  {
   "id": 12780,
-  "name": "ספל קרמיקה דו-גוני מט",
+  "name": "Two-Tone Pottery Mug",
   "cat": "mugs",
-  "preview": "mug",
-  "desc": "ספל בסגנון כלי חרס עם גימור מט רך, בחמישה גוונים טבעיים.",
+  "desc": "A pottery-style mug with a soft matte finish, in five natural glaze colors.",
   "features": [
-   "קרמיקה בגימור מט",
-   "300 מ״ל",
-   "5 גוונים לבחירה"
+   "Matte-finish ceramic",
+   "10 oz",
+   "5 glaze colors"
   ],
   "provider": "District Photo",
   "prod_days": 0.8,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size",
@@ -269,52 +285,52 @@ const PRODUCTS = [
    {
     "vid": 465164,
     "opts": {
-     "size": "300 מ״ל",
-     "color": "ירוק מרווה"
+     "size": "10 oz",
+     "color": "Sage Green"
     },
-    "price": 169,
+    "price": 32.99,
     "cost_usd": 10.7,
-    "ship_usd": 16.69
+    "ship_usd": 7.29
    },
    {
     "vid": 465144,
     "opts": {
-     "size": "300 מ״ל",
-     "color": "תכלת"
+     "size": "10 oz",
+     "color": "Light Blue"
     },
-    "price": 169,
+    "price": 32.99,
     "cost_usd": 10.7,
-    "ship_usd": 16.69
+    "ship_usd": 7.29
    },
    {
     "vid": 465142,
     "opts": {
-     "size": "300 מ״ל",
-     "color": "שחור"
+     "size": "10 oz",
+     "color": "Black"
     },
-    "price": 169,
+    "price": 32.99,
     "cost_usd": 10.7,
-    "ship_usd": 16.69
+    "ship_usd": 7.29
    },
    {
     "vid": 465143,
     "opts": {
-     "size": "300 מ״ל",
-     "color": "אפור"
+     "size": "10 oz",
+     "color": "Gray"
     },
-    "price": 169,
+    "price": 32.99,
     "cost_usd": 10.7,
-    "ship_usd": 16.69
+    "ship_usd": 7.29
    },
    {
     "vid": 465145,
     "opts": {
-     "size": "300 מ״ל",
-     "color": "אדום"
+     "size": "10 oz",
+     "color": "Red"
     },
-    "price": 169,
+    "price": 32.99,
     "cost_usd": 10.7,
-    "ship_usd": 16.69
+    "ship_usd": 7.29
    }
   ],
   "images": [
@@ -324,25 +340,24 @@ const PRODUCTS = [
    "img/products/12780-4.jpg",
    "img/products/12780-5.jpg"
   ],
-  "from": 169
+  "from": 32.99
  },
  {
   "id": 438,
-  "name": "שטיח שניל לסלון",
+  "name": "Chenille Area Rug",
   "cat": "rugs",
-  "preview": "rug",
-  "desc": "שטיח שניל רך עם שוליים תפורים והדפסה עזה בצבעים.",
+  "desc": "A soft chenille area rug with hemmed edges and vivid, full-color print.",
   "features": [
-   "100% פוליאסטר שניל",
-   "שוליים תפורים",
-   "גב אפור",
-   "סטייה אפשרית של עד ±5 ס״מ בגודל"
+   "100% polyester chenille",
+   "Hemmed edges",
+   "Grey underside",
+   "Size may vary by ±2–3.5″"
   ],
   "provider": "MWW On Demand",
   "prod_days": 2.3,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -351,38 +366,65 @@ const PRODUCTS = [
    {
     "vid": 62320,
     "opts": {
-     "size": "61×91 ס״מ"
+     "size": "24″ × 36″"
     },
-    "price": 229,
+    "price": 65.99,
     "cost_usd": 24.53,
-    "ship_usd": 13.09
-   },
-   {
-    "vid": 62576,
-    "opts": {
-     "size": "91×61 ס״מ"
-    },
-    "price": 229,
-    "cost_usd": 24.53,
-    "ship_usd": 13.09
+    "ship_usd": 11.79
    },
    {
     "vid": 62577,
     "opts": {
-     "size": "152×91 ס״מ"
+     "size": "60″ × 36″"
     },
-    "price": 459,
+    "price": 149.99,
     "cost_usd": 49.15,
-    "ship_usd": 27.09
+    "ship_usd": 33.89
    },
    {
-    "vid": 62321,
+    "vid": 399472,
     "opts": {
-     "size": "91×152 ס״מ"
+     "size": "30″ × 96″"
     },
-    "price": 459,
-    "cost_usd": 49.15,
-    "ship_usd": 27.09
+    "price": 200.99,
+    "cost_usd": 62.94,
+    "ship_usd": 48.59
+   },
+   {
+    "vid": 62322,
+    "opts": {
+     "size": "48″ × 72″"
+    },
+    "price": 229.99,
+    "cost_usd": 76.73,
+    "ship_usd": 50.59
+   },
+   {
+    "vid": 399474,
+    "opts": {
+     "size": "60″ × 84″"
+    },
+    "price": 276.99,
+    "cost_usd": 105.17,
+    "ship_usd": 48.59
+   },
+   {
+    "vid": 399475,
+    "opts": {
+     "size": "96″ × 120″"
+    },
+    "price": 551.99,
+    "cost_usd": 253.45,
+    "ship_usd": 52.99
+   },
+   {
+    "vid": 399473,
+    "opts": {
+     "size": "108″ × 144″"
+    },
+    "price": 720.99,
+    "cost_usd": 343.1,
+    "ship_usd": 56.99
    }
   ],
   "images": [
@@ -391,24 +433,23 @@ const PRODUCTS = [
    "img/products/438-3.jpg",
    "img/products/438-4.jpg"
   ],
-  "from": 229
+  "from": 65.99
  },
  {
   "id": 254,
-  "name": "שטיחון אמבטיה מוקצף",
+  "name": "Memory Foam Bath Mat",
   "cat": "rugs",
-  "preview": "rug",
-  "desc": "שטיחון אמבטיה מספוג זיכרון רך, עם גב מונע החלקה.",
+  "desc": "A plush memory foam bath mat with an anti-slip backing.",
   "features": [
-   "ספוג זיכרון מיקרופייבר",
-   "גב מונע החלקה",
-   "שוליים מוגמרים"
+   "Memory foam microfiber",
+   "Anti-slip backing",
+   "Bound edges"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.6,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -417,20 +458,20 @@ const PRODUCTS = [
    {
     "vid": 42084,
     "opts": {
-     "size": "61×43 ס״מ"
+     "size": "24″ × 17″"
     },
-    "price": 179,
+    "price": 44.99,
     "cost_usd": 17.55,
-    "ship_usd": 12.49
+    "ship_usd": 7.29
    },
    {
     "vid": 42083,
     "opts": {
-     "size": "86×53 ס״מ"
+     "size": "34″ × 21″"
     },
-    "price": 249,
+    "price": 68.99,
     "cost_usd": 27.7,
-    "ship_usd": 13.39
+    "ship_usd": 10.39
    }
   ],
   "images": [
@@ -440,24 +481,23 @@ const PRODUCTS = [
    "img/products/254-4.jpg",
    "img/products/254-5.jpg"
   ],
-  "from": 179
+  "from": 44.99
  },
  {
   "id": 352,
-  "name": "מגבת חוף",
+  "name": "Beach Towel",
   "cat": "towels",
-  "preview": "towel",
-  "desc": "מגבת חוף גדולה עם הדפסה בצד אחד וגב כותנה לבן וסופג.",
+  "desc": "A generous beach towel with your print on one side and soft white cotton loops on the back.",
   "features": [
-   "52% פוליאסטר, 48% כותנה",
-   "הדפסה חד-צדדית",
-   "גב לולאות כותנה לבן"
+   "52% polyester, 48% cotton",
+   "One-sided print",
+   "White cotton loop backing"
   ],
   "provider": "SPOKE Custom Products",
   "prod_days": 1.7,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -466,20 +506,20 @@ const PRODUCTS = [
    {
     "vid": 44444,
     "opts": {
-     "size": "76×152 ס״מ"
+     "size": "30″ × 60″"
     },
-    "price": 269,
+    "price": 58.99,
     "cost_usd": 23.81,
-    "ship_usd": 20.79
+    "ship_usd": 8.79
    },
    {
     "vid": 44445,
     "opts": {
-     "size": "91×183 ס״מ"
+     "size": "36″ × 72″"
     },
-    "price": 309,
+    "price": 70.99,
     "cost_usd": 30.46,
-    "ship_usd": 20.79
+    "ship_usd": 8.79
    }
   ],
   "images": [
@@ -488,24 +528,23 @@ const PRODUCTS = [
    "img/products/352-3.jpg",
    "img/products/352-4.jpg"
   ],
-  "from": 269
+  "from": 58.99
  },
  {
   "id": 797,
-  "name": "מגבת ידיים",
+  "name": "Hand Towel",
   "cat": "towels",
-  "preview": "towel",
-  "desc": "מגבת ידיים רכה לאמבטיה או למטבח, עם הדפסה בצד אחד.",
+  "desc": "A soft hand towel for the bathroom or kitchen, printed on one side.",
   "features": [
-   "52% פוליאסטר, 48% כותנה",
-   "71×41 ס״מ",
-   "רכה למגע"
+   "52% polyester, 48% cotton",
+   "28″ × 16″",
+   "Soft to the touch"
   ],
   "provider": "SPOKE Custom Products",
   "prod_days": 0.9,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "color",
@@ -515,12 +554,12 @@ const PRODUCTS = [
    {
     "vid": 75004,
     "opts": {
-     "color": "לבן",
-     "size": "71×41 ס״מ"
+     "color": "White",
+     "size": "28″ × 16″"
     },
-    "price": 129,
+    "price": 30.99,
     "cost_usd": 11.0,
-    "ship_usd": 10.39
+    "ship_usd": 6.09
    }
   ],
   "images": [
@@ -530,24 +569,23 @@ const PRODUCTS = [
    "img/products/797-4.jpg",
    "img/products/797-5.jpg"
   ],
-  "from": 129
+  "from": 30.99
  },
  {
   "id": 1003,
-  "name": "מגבת מטבח",
+  "name": "Kitchen Tea Towel",
   "cat": "towels",
-  "preview": "towel",
-  "desc": "מגבת מטבח קלה, מכותנה או מפוליאסטר.",
+  "desc": "A lightweight tea towel in cotton twill or polyester.",
   "features": [
-   "כותנה טוויל או פוליאסטר",
-   "46×76 ס״מ",
-   "הדפסה חד-צדדית"
+   "Cotton twill or polyester",
+   "18″ × 30″",
+   "One-sided print"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.6,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "material",
@@ -555,24 +593,24 @@ const PRODUCTS = [
   ],
   "variants": [
    {
-    "vid": 79428,
-    "opts": {
-     "material": "כותנה",
-     "size": "46×76 ס״מ"
-    },
-    "price": 159,
-    "cost_usd": 14.65,
-    "ship_usd": 11.69
-   },
-   {
     "vid": 79429,
     "opts": {
-     "material": "פוליאסטר",
-     "size": "46×76 ס״מ"
+     "material": "Polyester",
+     "size": "18″ × 30″"
     },
-    "price": 159,
+    "price": 34.99,
     "cost_usd": 13.63,
-    "ship_usd": 11.69
+    "ship_usd": 5.59
+   },
+   {
+    "vid": 79428,
+    "opts": {
+     "material": "Cotton Twill",
+     "size": "18″ × 30″"
+    },
+    "price": 36.99,
+    "cost_usd": 14.65,
+    "ship_usd": 5.59
    }
   ],
   "images": [
@@ -582,25 +620,24 @@ const PRODUCTS = [
    "img/products/1003-4.jpg",
    "img/products/1003-5.jpg"
   ],
-  "from": 159
+  "from": 34.99
  },
  {
   "id": 296,
-  "name": "ציפית לשמיכה (כיסוי פוך)",
+  "name": "Duvet Cover",
   "cat": "bedding",
-  "preview": "bedding",
-  "desc": "כיסוי פוך ממיקרופייבר קל עם רוכסן נסתר. עובד עם כל שמיכת פוך בגודל המתאים.",
+  "desc": "A lightweight microfiber duvet cover with a hidden zipper. Fits any standard insert of the same size.",
   "features": [
-   "100% מיקרופייבר פוליאסטר",
-   "רוכסן נסתר",
-   "לבן או קרם בצד האחורי",
-   "ללא ציפיות כריות וללא מילוי"
+   "100% polyester microfiber",
+   "Hidden zipper closure",
+   "White or cream reverse side",
+   "Insert and pillowcases not included"
   ],
   "provider": "MWW On Demand",
   "prod_days": 2.5,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size",
@@ -608,84 +645,84 @@ const PRODUCTS = [
   ],
   "variants": [
    {
-    "vid": 81992,
-    "opts": {
-     "size": "יחיד XL",
-     "color": "לבן"
-    },
-    "price": 499,
-    "cost_usd": 67.93,
-    "ship_usd": 15.69
-   },
-   {
     "vid": 43420,
     "opts": {
-     "size": "יחיד",
-     "color": "קרם"
+     "size": "Twin",
+     "color": "Cream"
     },
-    "price": 499,
+    "price": 139.99,
     "cost_usd": 67.67,
-    "ship_usd": 15.69
+    "ship_usd": 9.99
    },
    {
     "vid": 43422,
     "opts": {
-     "size": "יחיד",
-     "color": "לבן"
+     "size": "Twin",
+     "color": "White"
     },
-    "price": 499,
+    "price": 139.99,
     "cost_usd": 67.67,
-    "ship_usd": 15.69
+    "ship_usd": 9.99
+   },
+   {
+    "vid": 81992,
+    "opts": {
+     "size": "Twin XL",
+     "color": "White"
+    },
+    "price": 140.99,
+    "cost_usd": 67.93,
+    "ship_usd": 9.99
    },
    {
     "vid": 81991,
     "opts": {
-     "size": "יחיד XL",
-     "color": "קרם"
+     "size": "Twin XL",
+     "color": "Cream"
     },
-    "price": 499,
+    "price": 140.99,
     "cost_usd": 67.93,
-    "ship_usd": 15.69
+    "ship_usd": 9.99
    },
    {
     "vid": 43421,
     "opts": {
-     "size": "זוגי",
-     "color": "קרם"
+     "size": "Queen",
+     "color": "Cream"
     },
-    "price": 599,
+    "price": 164.99,
     "cost_usd": 80.84,
-    "ship_usd": 19.29
+    "ship_usd": 10.79
    },
    {
     "vid": 43423,
     "opts": {
-     "size": "זוגי",
-     "color": "לבן"
+     "size": "Queen",
+     "color": "White"
     },
-    "price": 599,
+    "price": 164.99,
     "cost_usd": 80.84,
-    "ship_usd": 19.29
+    "ship_usd": 10.79
    },
    {
     "vid": 81989,
     "opts": {
-     "size": "קינג",
-     "color": "קרם"
+     "size": "King",
+     "color": "Cream"
     },
-    "price": 679,
+    "price": 196.99,
     "cost_usd": 94.93,
-    "ship_usd": 19.29
+    "ship_usd": 14.29
    },
    {
     "vid": 81990,
     "opts": {
-     "size": "קינג",
-     "color": "לבן"
+     "size": "King",
+     "color": "White"
     },
-    "price": 679,
+    "price": 196.99,
     "cost_usd": 94.93,
-    "ship_usd": 19.29
+    "ship_usd": 14.29
    }
   ],
   "images": [
@@ -695,24 +732,23 @@ const PRODUCTS = [
    "img/products/296-4.jpg",
    "img/products/296-5.jpg"
   ],
-  "from": 499
+  "from": 139.99
  },
  {
   "id": 1590,
-  "name": "ציפית לכרית שינה",
+  "name": "Pillowcase",
   "cat": "bedding",
-  "preview": "pillow",
-  "desc": "ציפית מיקרופייבר עם הדפסה דו-צדדית ושוליים מקופלים. אפשר לכבס במכונה.",
+  "desc": "A microfiber pillowcase printed on both sides, with a hemmed cuff. Machine washable.",
   "features": [
-   "100% פוליאסטר",
-   "הדפסה דו-צדדית",
-   "כביסה במכונה"
+   "100% polyester",
+   "Double-sided print",
+   "Machine washable"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.7,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -721,20 +757,20 @@ const PRODUCTS = [
    {
     "vid": 110817,
     "opts": {
-     "size": "51×76 ס״מ"
+     "size": "20″ × 30″"
     },
-    "price": 169,
+    "price": 43.99,
     "cost_usd": 14.99,
-    "ship_usd": 12.49
+    "ship_usd": 9.09
    },
    {
     "vid": 110818,
     "opts": {
-     "size": "51×102 ס״מ"
+     "size": "20″ × 40″"
     },
-    "price": 179,
+    "price": 46.99,
     "cost_usd": 16.77,
-    "ship_usd": 12.49
+    "ship_usd": 9.09
    }
   ],
   "images": [
@@ -744,25 +780,24 @@ const PRODUCTS = [
    "img/products/1590-4.jpg",
    "img/products/1590-5.jpg"
   ],
-  "from": 169
+  "from": 43.99
  },
  {
   "id": 220,
-  "name": "כרית נוי מרובעת",
+  "name": "Square Throw Pillow",
   "cat": "pillows",
-  "preview": "pillow",
-  "desc": "כרית נוי עם מילוי, הדפסה דו-צדדית ורוכסן נסתר. ממגוון גדלים.",
+  "desc": "A throw pillow with insert, printed on both sides, with a concealed zipper. Seven sizes.",
   "features": [
-   "כיסוי ומילוי 100% פוליאסטר",
-   "הדפסה דו-צדדית",
-   "רוכסן נסתר",
-   "המילוי גדול מעט מהכיסוי, לכרית מלאה"
+   "Polyester cover and insert",
+   "Double-sided print",
+   "Concealed zipper",
+   "Insert is slightly larger for a full look"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.5,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -771,65 +806,65 @@ const PRODUCTS = [
    {
     "vid": 41521,
     "opts": {
-     "size": "36×36 ס״מ"
+     "size": "14″ × 14″"
     },
-    "price": 179,
+    "price": 48.99,
     "cost_usd": 16.67,
-    "ship_usd": 12.79
+    "ship_usd": 10.19
    },
    {
     "vid": 41524,
     "opts": {
-     "size": "41×41 ס״מ"
+     "size": "16″ × 16″"
     },
-    "price": 219,
+    "price": 52.99,
     "cost_usd": 18.21,
-    "ship_usd": 17.39
+    "ship_usd": 10.89
    },
    {
     "vid": 41527,
     "opts": {
-     "size": "46×46 ס״מ"
+     "size": "18″ × 18″"
     },
-    "price": 229,
+    "price": 58.99,
     "cost_usd": 20.38,
-    "ship_usd": 17.39
+    "ship_usd": 12.09
    },
    {
     "vid": 41530,
     "opts": {
-     "size": "51×51 ס״מ"
+     "size": "20″ × 20″"
     },
-    "price": 299,
+    "price": 75.99,
     "cost_usd": 24.43,
-    "ship_usd": 25.99
+    "ship_usd": 17.69
    },
    {
     "vid": 244992,
     "opts": {
-     "size": "61×61 ס״מ"
+     "size": "24″ × 24″"
     },
-    "price": 379,
+    "price": 95.99,
     "cost_usd": 35.57,
-    "ship_usd": 27.09
+    "ship_usd": 17.69
    },
    {
     "vid": 244993,
     "opts": {
-     "size": "66×66 ס״מ"
+     "size": "26″ × 26″"
     },
-    "price": 409,
+    "price": 105.99,
     "cost_usd": 41.08,
-    "ship_usd": 27.09
+    "ship_usd": 17.69
    },
    {
     "vid": 244994,
     "opts": {
-     "size": "71×71 ס״מ"
+     "size": "28″ × 28″"
     },
-    "price": 429,
+    "price": 111.99,
     "cost_usd": 44.37,
-    "ship_usd": 27.09
+    "ship_usd": 17.69
    }
   ],
   "images": [
@@ -839,25 +874,24 @@ const PRODUCTS = [
    "img/products/220-4.jpg",
    "img/products/220-5.jpg"
   ],
-  "from": 179
+  "from": 48.99
  },
  {
   "id": 223,
-  "name": "כרית נוי זמש",
+  "name": "Faux Suede Throw Pillow",
   "cat": "pillows",
-  "preview": "pillow",
-  "desc": "כרית נוי בכיסוי דמוי זמש רך ונעים למגע, עם מילוי.",
+  "desc": "A throw pillow in a soft faux suede cover, insert included.",
   "features": [
-   "כיסוי דמוי זמש",
-   "מילוי פוליאסטר כלול",
-   "הדפסה דו-צדדית",
-   "רוכסן נסתר"
+   "Faux suede cover",
+   "Polyester insert included",
+   "Double-sided print",
+   "Concealed zipper"
   ],
   "provider": "MWW On Demand",
   "prod_days": 2,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -866,38 +900,38 @@ const PRODUCTS = [
    {
     "vid": 41674,
     "opts": {
-     "size": "36×36 ס״מ"
+     "size": "14″ × 14″"
     },
-    "price": 189,
+    "price": 49.99,
     "cost_usd": 17.5,
-    "ship_usd": 12.79
+    "ship_usd": 10.19
    },
    {
     "vid": 41677,
     "opts": {
-     "size": "41×41 ס״מ"
+     "size": "16″ × 16″"
     },
-    "price": 229,
+    "price": 57.99,
     "cost_usd": 20.79,
-    "ship_usd": 17.39
+    "ship_usd": 10.89
    },
    {
     "vid": 41680,
     "opts": {
-     "size": "46×46 ס״מ"
+     "size": "18″ × 18″"
     },
-    "price": 259,
+    "price": 67.99,
     "cost_usd": 25.53,
-    "ship_usd": 17.39
+    "ship_usd": 12.09
    },
    {
     "vid": 41683,
     "opts": {
-     "size": "51×51 ס״מ"
+     "size": "20″ × 20″"
     },
-    "price": 329,
+    "price": 82.99,
     "cost_usd": 27.96,
-    "ship_usd": 27.09
+    "ship_usd": 17.69
    }
   ],
   "images": [
@@ -907,25 +941,24 @@ const PRODUCTS = [
    "img/products/223-4.jpg",
    "img/products/223-5.jpg"
   ],
-  "from": 189
+  "from": 49.99
  },
  {
   "id": 538,
-  "name": "כרית נוי מלבנית (לומבר)",
+  "name": "Lumbar Pillow",
   "cat": "pillows",
-  "preview": "pillow",
-  "desc": "כרית מלבנית לספה או למיטה, עם מילוי נשלף.",
+  "desc": "A rectangular lumbar pillow for the sofa or bed, with a removable insert.",
   "features": [
-   "כיסוי ומילוי פוליאסטר",
-   "51×36 ס״מ",
-   "הדפסה דו-צדדית",
-   "רוכסן נסתר"
+   "Polyester cover and insert",
+   "20″ × 14″",
+   "Double-sided print",
+   "Concealed zipper"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.6,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -934,11 +967,11 @@ const PRODUCTS = [
    {
     "vid": 69371,
     "opts": {
-     "size": "51×36 ס״מ"
+     "size": "20″ × 14″"
     },
-    "price": 219,
+    "price": 58.99,
     "cost_usd": 20.46,
-    "ship_usd": 16.19
+    "ship_usd": 12.09
    }
   ],
   "images": [
@@ -948,24 +981,23 @@ const PRODUCTS = [
    "img/products/538-4.jpg",
    "img/products/538-5.jpg"
   ],
-  "from": 219
+  "from": 58.99
  },
  {
   "id": 522,
-  "name": "שמיכת קטיפה רכה",
+  "name": "Velveteen Plush Blanket",
   "cat": "blankets",
-  "preview": "blanket",
-  "desc": "שמיכת קטיפה רכה במיוחד עם הדפסה עשירה בפרטים בצד אחד.",
+  "desc": "An extra-soft velveteen blanket with a crisp, vivid print on one side.",
   "features": [
-   "100% פוליאסטר",
-   "בד בינוני-כבד, 300 גרם למ״ר",
-   "הדפסה חד-צדדית חדה וצבעונית"
+   "100% polyester",
+   "Medium-heavy fabric, 300 g/m²",
+   "One-sided, high-detail print"
   ],
-  "provider": "SPOKE Custom Products",
-  "prod_days": 2.8,
+  "provider": "Miami Sublimation",
+  "prod_days": 1.6,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -974,29 +1006,29 @@ const PRODUCTS = [
    {
     "vid": 68322,
     "opts": {
-     "size": "76×102 ס״מ"
+     "size": "30″ × 40″"
     },
-    "price": 169,
-    "cost_usd": 14.78,
-    "ship_usd": 12.99
+    "price": 37.99,
+    "cost_usd": 13.73,
+    "ship_usd": 6.89
    },
    {
     "vid": 68323,
     "opts": {
-     "size": "127×152 ס״מ"
+     "size": "50″ × 60″"
     },
-    "price": 269,
-    "cost_usd": 23.68,
-    "ship_usd": 20.79
+    "price": 55.99,
+    "cost_usd": 20.36,
+    "ship_usd": 10.39
    },
    {
     "vid": 68324,
     "opts": {
-     "size": "152×203 ס״מ"
+     "size": "60″ × 80″"
     },
-    "price": 379,
-    "cost_usd": 32.51,
-    "ship_usd": 31.19
+    "price": 80.99,
+    "cost_usd": 32.07,
+    "ship_usd": 12.49
    }
   ],
   "images": [
@@ -1006,24 +1038,23 @@ const PRODUCTS = [
    "img/products/522-4.jpg",
    "img/products/522-5.jpg"
   ],
-  "from": 169
+  "from": 37.99
  },
  {
   "id": 238,
-  "name": "שמיכת שרפה פליז",
+  "name": "Sherpa Fleece Blanket",
   "cat": "blankets",
-  "preview": "blanket",
-  "desc": "שמיכת פליז בעובי 3 מ״מ עם צד אחורי קטיפתי וחם.",
+  "desc": "A cozy 1/8″ thick fleece blanket with a plush sherpa back.",
   "features": [
-   "100% פוליאסטר, עובי 3 מ״מ",
-   "הדפסה חד-צדדית",
-   "צד אחורי קטיפתי"
+   "100% polyester, 1/8″ thick",
+   "One-sided print",
+   "Plush velvety back"
   ],
   "provider": "MWW On Demand",
   "prod_days": 0.8,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -1032,29 +1063,29 @@ const PRODUCTS = [
    {
     "vid": 120658,
     "opts": {
-     "size": "76×102 ס״מ"
+     "size": "30″ × 40″"
     },
-    "price": 279,
+    "price": 57.99,
     "cost_usd": 24.81,
-    "ship_usd": 20.79
+    "ship_usd": 6.89
    },
    {
     "vid": 41656,
     "opts": {
-     "size": "127×152 ס״מ"
+     "size": "50″ × 60″"
     },
-    "price": 329,
+    "price": 80.99,
     "cost_usd": 34.29,
-    "ship_usd": 20.79
+    "ship_usd": 10.39
    },
    {
     "vid": 41659,
     "opts": {
-     "size": "152×203 ס״מ"
+     "size": "60″ × 80″"
     },
-    "price": 479,
+    "price": 111.99,
     "cost_usd": 49.26,
-    "ship_usd": 31.19
+    "ship_usd": 12.49
    }
   ],
   "images": [
@@ -1064,25 +1095,24 @@ const PRODUCTS = [
    "img/products/238-4.jpg",
    "img/products/238-5.jpg"
   ],
-  "from": 279
+  "from": 57.99
  },
  {
   "id": 1626,
-  "name": "שמיכה ארוגה עם פרנזים",
+  "name": "Woven Fringe Blanket",
   "cat": "blankets",
-  "preview": "blanket",
-  "desc": "שמיכת כותנה ארוגה עם פרנזים צבעוניים. מתאימה במיוחד לאיורים ולתמונות.",
+  "desc": "A woven cotton blanket with colorful fringed edges. Great for illustrations and photos.",
   "features": [
-   "100% כותנה",
-   "חוטים ארוגים",
-   "פרנזים צבעוניים",
-   "גרסה לאיור או לתמונה"
+   "100% cotton",
+   "Woven threads",
+   "Colorful fringe",
+   "Artwork or photo version"
   ],
-  "provider": "MWW On Demand",
-  "prod_days": 1,
+  "provider": "Pure Country, Inc.",
+  "prod_days": 1.7,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "finish",
@@ -1092,62 +1122,82 @@ const PRODUCTS = [
    {
     "vid": 112797,
     "opts": {
-     "finish": "לתמונה",
-     "size": "132×94 ס״מ"
+     "finish": "Photo",
+     "size": "52″ × 37″"
     },
-    "price": 299,
-    "cost_usd": 28.89,
-    "ship_usd": 20.79
+    "price": 68.99,
+    "cost_usd": 27.86,
+    "ship_usd": 10.39
    },
    {
     "vid": 112794,
     "opts": {
-     "finish": "לאיור / גרפיקה",
-     "size": "132×94 ס״מ"
+     "finish": "Artwork",
+     "size": "52″ × 37″"
     },
-    "price": 299,
-    "cost_usd": 28.89,
-    "ship_usd": 20.79
-   },
-   {
-    "vid": 112795,
-    "opts": {
-     "finish": "לאיור / גרפיקה",
-     "size": "152×127 ס״מ"
-    },
-    "price": 359,
-    "cost_usd": 39.73,
-    "ship_usd": 20.79
+    "price": 68.99,
+    "cost_usd": 27.86,
+    "ship_usd": 10.39
    },
    {
     "vid": 112798,
     "opts": {
-     "finish": "לתמונה",
-     "size": "152×127 ס״מ"
+     "finish": "Photo",
+     "size": "60″ × 50″"
     },
-    "price": 359,
-    "cost_usd": 39.73,
-    "ship_usd": 20.79
+    "price": 86.99,
+    "cost_usd": 37.52,
+    "ship_usd": 10.39
    },
    {
-    "vid": 112796,
+    "vid": 112795,
     "opts": {
-     "finish": "לאיור / גרפיקה",
-     "size": "203×152 ס״מ"
+     "finish": "Artwork",
+     "size": "60″ × 50″"
     },
-    "price": 549,
-    "cost_usd": 60.94,
-    "ship_usd": 31.19
+    "price": 86.99,
+    "cost_usd": 37.52,
+    "ship_usd": 10.39
    },
    {
-    "vid": 112799,
+    "vid": 399289,
     "opts": {
-     "finish": "לתמונה",
-     "size": "203×152 ס״מ"
+     "finish": "Artwork",
+     "size": "54″ × 70″"
     },
-    "price": 549,
-    "cost_usd": 60.94,
-    "ship_usd": 31.19
+    "price": 102.99,
+    "cost_usd": 46.31,
+    "ship_usd": 10.39
+   },
+   {
+    "vid": 399291,
+    "opts": {
+     "finish": "Photo",
+     "size": "54″ × 70″"
+    },
+    "price": 102.99,
+    "cost_usd": 46.31,
+    "ship_usd": 10.39
+   },
+   {
+    "vid": 399290,
+    "opts": {
+     "finish": "Artwork",
+     "size": "60″ × 80″"
+    },
+    "price": 129.99,
+    "cost_usd": 59.26,
+    "ship_usd": 12.49
+   },
+   {
+    "vid": 399292,
+    "opts": {
+     "finish": "Photo",
+     "size": "60″ × 80″"
+    },
+    "price": 129.99,
+    "cost_usd": 59.26,
+    "ship_usd": 12.49
    }
   ],
   "images": [
@@ -1157,24 +1207,23 @@ const PRODUCTS = [
    "img/products/1626-4.jpg",
    "img/products/1626-5.jpg"
   ],
-  "from": 299
+  "from": 68.99
  },
  {
   "id": 235,
-  "name": "וילון מקלחת",
+  "name": "Shower Curtain",
   "cat": "more",
-  "preview": "towel",
-  "desc": "וילון מקלחת עם הדפסה מלאה בצד אחד. הטבעות לא כלולות.",
+  "desc": "A full-print shower curtain. Hooks not included.",
   "features": [
-   "100% פוליאסטר",
-   "180×188 ס״מ",
-   "טבעות לא כלולות"
+   "100% polyester",
+   "71″ × 74″",
+   "Hooks not included"
   ],
   "provider": "MWW On Demand",
   "prod_days": 0.8,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -1183,11 +1232,11 @@ const PRODUCTS = [
    {
     "vid": 41653,
     "opts": {
-     "size": "180×188 ס״מ"
+     "size": "71″ × 74″"
     },
-    "price": 339,
+    "price": 91.99,
     "cost_usd": 40.8,
-    "ship_usd": 15.69
+    "ship_usd": 9.99
    }
   ],
   "images": [
@@ -1196,24 +1245,23 @@ const PRODUCTS = [
    "img/products/235-3.jpg",
    "img/products/235-4.jpg"
   ],
-  "from": 339
+  "from": 91.99
  },
  {
   "id": 418,
-  "name": "סינר מטבח",
+  "name": "Kitchen Apron",
   "cat": "more",
-  "preview": "towel",
-  "desc": "סינר מטבח עם הדפסה מלאה ורצועות שחורות נשלפות.",
+  "desc": "An all-over print apron with black detachable straps.",
   "features": [
-   "100% פוליאסטר",
-   "מידה אחת",
-   "רצועות טוויל נשלפות"
+   "100% polyester",
+   "One size",
+   "Detachable twill straps"
   ],
   "provider": "MWW On Demand",
   "prod_days": 1.1,
   "ship_days": [
-   10,
-   30
+   2,
+   5
   ],
   "optionTypes": [
    "size"
@@ -1222,11 +1270,11 @@ const PRODUCTS = [
    {
     "vid": 61434,
     "opts": {
-     "size": "מידה אחת"
+     "size": "One size"
     },
-    "price": 209,
+    "price": 51.99,
     "cost_usd": 22.54,
-    "ship_usd": 11.19
+    "ship_usd": 6.19
    }
   ],
   "images": [
@@ -1235,6 +1283,6 @@ const PRODUCTS = [
    "img/products/418-3.jpg",
    "img/products/418-4.jpg"
   ],
-  "from": 209
+  "from": 51.99
  }
 ];
