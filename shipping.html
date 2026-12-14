@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261214c">
+  <link rel="stylesheet" href="style.css?v=20261214d">
 </head>
 <body>
   <div id="siteHeader"></div>
@@ -52,8 +52,8 @@
     </article>
   </main>
   <div id="siteFooter"></div>
-  <script src="data/products.js?v=20261214c"></script>
-  <script src="js/common.js?v=20261214c"></script>
+  <script src="data/products.js?v=20261214d"></script>
+  <script src="js/common.js?v=20261214d"></script>
   <script>document.addEventListener("DOMContentLoaded",()=>{$("#shipTable").innerHTML=PRODUCTS.map(p=>`<tr><td><a href="product.html?id=${p.id}">${esc(p.name)}</a></td><td>1–${Math.max(1,Math.ceil(p.prod_days)+1)}</td><td>${p.ship_days[0]}–${p.ship_days[1]}</td><td>Free</td></tr>`).join("")});</script>
 </body>
 </html>

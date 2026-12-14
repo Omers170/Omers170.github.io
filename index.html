@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261214c">
+  <link rel="stylesheet" href="style.css?v=20261214d">
 </head>
 <body>
   <div id="siteHeader"></div>
@@ -32,8 +32,11 @@
           </ul>
         </div>
         <div>
-          <div class="stage" id="stage"></div>
-          <div class="swatches" id="swatches"><span>Try a style</span></div>
+          <div class="stage">
+            <a class="stage__item" href="product.html?id=1626"><img src="img/products/1626-1.jpg" alt="Woven throw blanket with a custom rabbit and flower print on a sofa"><span class="stage__label">Woven blanket</span></a>
+            <a class="stage__item" href="product.html?id=1003"><img src="img/products/1003-2.jpg" alt="Printed tea towel hanging in a kitchen"><span class="stage__label">Tea towel</span></a>
+            <a class="stage__item" href="product.html?id=635"><img src="img/products/635-1.jpg" alt="Accent mug printed with a personal message"><span class="stage__label">Accent mug</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -127,31 +130,17 @@
 
   <div id="siteFooter"></div>
 
-  <script src="data/products.js?v=20261214c"></script>
-  <script src="js/common.js?v=20261214c"></script>
+  <script src="data/products.js?v=20261214d"></script>
+  <script src="js/common.js?v=20261214d"></script>
   <script>
   document.addEventListener("DOMContentLoaded", () => {
-    /* ---- Hero stage: same design on three products ---- */
-    const stageIds = [[296, "Duvet cover"], [478, "Mug"], [223, "Pillow"]];
-    let seed = 1;
-    function drawStage(style) {
-      const url = generatePattern("hero-" + seed, style);
-      $("#stage").innerHTML = stageIds.map(([id, label]) =>
-        `<a class="stage__item" href="product.html?id=${id}">${mockupHTML(productById(id), url, style, false)}<span class="stage__label">${label}</span></a>`).join("");
-      $$("#swatches .swatch").forEach((b) => b.setAttribute("aria-pressed", b.dataset.style === style));
-    }
-    $("#swatches").insertAdjacentHTML("beforeend", Object.entries(STYLES).map(([k, s]) =>
-      `<button class="swatch" data-style="${k}" aria-label="${s.name} style" title="${s.name}" style="background:conic-gradient(${s.palette.slice(1).join(",")})"></button>`).join(""));
-    $$("#swatches .swatch").forEach((b) => b.addEventListener("click", () => { seed++; drawStage(b.dataset.style); }));
-    drawStage("natural");
-
     $("#giftMock").innerHTML = mockupHTML(productById(522), generatePattern("gift-bloom", "watercolor"), "watercolor", false);
 
     /* ---- Rooms ---- */
     const ROOMS = [
       { key: "bedroom", name: "Bedroom", img: "img/products/296-2.jpg", ids: [296, 1590, 220, 223, 538, 522, 238] },
-      { key: "living", name: "Living room", img: "img/products/1626-1.jpg", ids: [438, 220, 223, 538, 1626, 522, 238] },
-      { key: "kitchen", name: "Kitchen", img: "img/products/1003-2.jpg", ids: [478, 635, 12780, 1003, 418] },
+      { key: "living", name: "Living room", img: "img/products/438-4.jpg", ids: [438, 220, 223, 538, 1626, 522, 238] },
+      { key: "kitchen", name: "Kitchen", img: "img/products/797-5.jpg", ids: [478, 635, 12780, 1003, 418] },
       { key: "bath", name: "Bath", img: "img/products/235-3.jpg", ids: [254, 352, 797, 235] },
     ];
     $("#roomGrid").innerHTML = ROOMS.map((r) =>
