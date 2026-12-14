@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261214b">
 </head>
 <body>
   <div id="siteHeader"></div>
@@ -24,8 +24,8 @@
     </article>
   </main>
   <div id="siteFooter"></div>
-  <script src="data/products.js"></script>
-  <script src="js/common.js"></script>
+  <script src="data/products.js?v=20261214b"></script>
+  <script src="js/common.js?v=20261214b"></script>
   <script>document.addEventListener("DOMContentLoaded",()=>{
     $("#priceTables").innerHTML=Object.entries(CATEGORIES).map(([k,n])=>{const ps=PRODUCTS.filter(p=>p.cat===k);if(!ps.length)return"";
       return `<h2>${n}</h2><div class="table-wrap"><table><thead><tr><th>Product</th><th>Option</th><th>Price</th></tr></thead><tbody>${ps.map(p=>p.variants.map((v,i)=>`<tr>${i===0?`<td rowspan="${p.variants.length}"><a href="product.html?id=${p.id}">${esc(p.name)}</a></td>`:""}<td>${p.optionTypes.map(t=>esc(v.opts[t])).join(" · ")}</td><td>${fmt(v.price)}</td></tr>`).join("")).join("")}</tbody></table></div>`}).join("");});</script>
