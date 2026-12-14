@@ -100,18 +100,18 @@ function renderChrome() {
   const link = (href, text) => `<a href="${href}" ${here === href ? 'aria-current="page"' : ""}>${text}</a>`;
   $("#siteHeader").innerHTML = `
     <a class="skip" href="#main">Skip to content</a>
-    <div class="announce">Free shipping on every order across the US · Free design preview</div>
+    <div class="announce">Free shipping across the US on every order · Free design preview</div>
     <header class="header">
       <div class="container header__inner">
-        <a href="index.html" class="logo" aria-label="${SITE.brand} home">Studio <span>Bayit</span></a>
+        <a href="index.html" class="logo" aria-label="${SITE.brand} home">Studio <i>Bayit</i></a>
         <nav class="nav" id="nav" aria-label="Main">
           ${link("index.html#shop", "Shop")}
+          ${link("index.html#rooms", "Rooms")}
           ${link("index.html#how", "How it works")}
           ${link("shipping.html", "Shipping")}
-          ${link("prices.html", "Prices")}
-          ${link("index.html#faq", "FAQ")}
+          ${link("index.html#faq", "Help")}
         </nav>
-        <a href="index.html#shop" class="btn btn--small">Start designing</a>
+        <a href="index.html#shop" class="btn btn--small">Design yours</a>
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
       </div>
     </header>`;
@@ -123,18 +123,17 @@ function renderChrome() {
     <footer class="footer">
       <div class="container footer__grid">
         <div>
-          <a href="index.html" class="logo">Studio <span>Bayit</span></a>
-          <p>Personalized home goods, printed on demand.</p>
+          <a href="index.html" class="logo">Studio <i>Bayit</i></a>
+          <p>Home goods printed with your photos and ideas, made to order in the USA.</p>
         </div>
         <div><h4>Shop</h4>
-          <a href="index.html#shop">All products</a><a href="prices.html">Price list</a><a href="shipping.html">Shipping &amp; delivery</a><a href="returns.html">Returns &amp; refunds</a>
+          <a href="index.html#shop">All products</a><a href="index.html#rooms">Shop by room</a><a href="prices.html">Price list</a><a href="index.html#gifts">Gifts</a>
         </div>
-        <div><h4>Info</h4>
-          <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="accessibility.html">Accessibility</a><a href="index.html#faq">FAQ</a>
+        <div><h4>Help</h4>
+          <a href="shipping.html">Shipping &amp; delivery</a><a href="returns.html">Returns &amp; refunds</a><a href="index.html#faq">FAQ</a><a href="https://wa.me/${SITE.whatsapp}" target="_blank" rel="noopener">Contact us</a>
         </div>
-        <div><h4>Contact</h4>
-          <a href="https://wa.me/${SITE.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>
-          <span>${esc(SITE.email)}</span><span>${esc(SITE.phoneDisplay)}</span>
+        <div><h4>Legal</h4>
+          <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="accessibility.html">Accessibility</a>
         </div>
       </div>
       <div class="container footer__copy">© 2026 ${SITE.brand}. All rights reserved.</div>
