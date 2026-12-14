@@ -4,65 +4,57 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Studio Bayit | מוצרים לבית בעיצוב אישי</title>
-  <meta name="description" content="שטיחים, ספלים, מגבות, מצעים וכריות – מודפסים בעיצוב אישי שלך. העלו תמונה או תארו רעיון, ראו תצוגה מקדימה בחינם.">
+  <meta name="description" content="ספלים, שטיחים, מגבות, מצעים, כריות ושמיכות בעיצוב אישי שלכם. העלו תמונה או תארו רעיון וראו תצוגה מקדימה בחינם. משלוח עד הבית כלול במחיר.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="siteHeader"></div>
 
-  <div class="announce">משלוח חינם בהזמנה מעל 249 ₪ · תצוגה מקדימה בחינם לכל עיצוב</div>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a href="#" class="logo">Studio <span>Bayit</span></a>
-      <nav class="nav" id="nav">
-        <a href="#collections">קולקציות</a>
-        <a href="#how">איך זה עובד</a>
-        <a href="#studio">הסטודיו</a>
-        <a href="#gifts">מתנות</a>
-        <a href="#faq">שאלות</a>
-      </nav>
-      <a href="#studio" class="btn btn--small">לעצב עכשיו</a>
-      <button class="nav-toggle" aria-label="תפריט" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-    </div>
-  </header>
-
-  <main>
-    <!-- HERO -->
+  <main id="main">
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__text">
-          <span class="eyebrow">עיצוב אישי לבית · מבוסס AI</span>
+          <span class="eyebrow">עיצוב אישי לבית</span>
           <h1>הבית שלך,<br><em>בעיצוב שלך</em></h1>
-          <p>העלו תמונה אהובה או תארו רעיון במילים, והבינה המלאכותית תהפוך אותו לעיצוב שמודפס על שטיח, ספל, מגבת או סט מצעים. רואים תצוגה מקדימה בחינם ומשלמים רק על מה שאוהבים.</p>
+          <p>העלו תמונה אהובה או תארו רעיון במילים, ואנחנו נהפוך אותו לעיצוב שמודפס על ספל, שטיח, מגבת, מצעים או כרית. רואים תצוגה מקדימה בחינם ומשלמים רק על מה שאוהבים.</p>
           <div class="hero__cta">
-            <a href="#studio" class="btn">התחילו לעצב</a>
+            <a href="#shop" class="btn">בחרו מוצר לעיצוב</a>
             <a href="#how" class="btn btn--ghost">איך זה עובד</a>
           </div>
           <ul class="trust">
             <li>✦ תצוגה מקדימה חינם</li>
-            <li>✦ הדפסה באיכות פרימיום</li>
-            <li>✦ משלוח עד הבית</li>
+            <li>✦ הדפסה עמידה שלא דוהה</li>
+            <li>✦ משלוח עד הבית כלול</li>
           </ul>
         </div>
-        <div class="hero__visual" id="heroVisual"></div>
+        <div class="hero__collage">
+          <img src="img/products/296-2.jpg" alt="סט מצעים מודפס בחדר שינה" class="c1">
+          <img src="img/products/478-4.jpg" alt="ספל קרמיקה על שולחן" class="c2">
+          <img src="img/products/1626-1.jpg" alt="שמיכה ארוגה על כורסה" class="c3">
+        </div>
       </div>
     </section>
 
-    <!-- COLLECTIONS -->
-    <section class="section" id="collections">
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cats" id="catTiles"></div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow">קולקציות</span>
-          <h2>בחרו מוצר, אנחנו נדפיס עליו את העיצוב שלכם</h2>
+          <span class="eyebrow">הקולקציה</span>
+          <h2>בחרו מוצר והתחילו לעצב</h2>
         </div>
-        <div class="grid-cats" id="catGrid"></div>
+        <div class="filters" id="filters" role="tablist" aria-label="סינון לפי קטגוריה"></div>
+        <div class="products" id="productGrid"></div>
       </div>
     </section>
 
-    <!-- HOW IT WORKS -->
     <section class="section section--sand" id="how">
       <div class="container">
         <div class="section__head">
@@ -70,128 +62,68 @@
           <h2>שלושה צעדים לבית שמרגיש כמו שלכם</h2>
         </div>
         <div class="steps">
-          <div class="step"><span class="step__num">1</span><h3>תמונה או רעיון</h3><p>העלו צילום של המשפחה, חיית המחמד או נוף אהוב, או פשוט תארו במילים מה תרצו לראות.</p></div>
-          <div class="step"><span class="step__num">2</span><h3>בוחרים סגנון</h3><p>צבעי מים, וינטג׳, מינימליסטי, בוהו או פופ ארט. ה-AI מתאים את העיצוב לאווירה של הבית.</p></div>
-          <div class="step"><span class="step__num">3</span><h3>רואים ומזמינים</h3><p>רואים את העיצוב על המוצר עוד לפני שמשלמים. אוהבים? מזמינים, ואנחנו מדפיסים ושולחים.</p></div>
+          <div class="step"><span class="step__num">1</span><h3>בוחרים מוצר</h3><p>ספל, שטיח, מגבת, מצעים, כרית או שמיכה, בגודל ובצבע שמתאימים לכם.</p></div>
+          <div class="step"><span class="step__num">2</span><h3>תמונה או רעיון</h3><p>מעלים צילום אהוב או מתארים במילים, ובוחרים סגנון: צבעי מים, וינטג׳, מינימליסטי, בוהו ועוד.</p></div>
+          <div class="step"><span class="step__num">3</span><h3>רואים ומזמינים</h3><p>רואים את העיצוב על המוצר האמיתי. מאשרים, ואנחנו מדפיסים ושולחים עד הבית.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- STUDIO -->
-    <section class="section" id="studio">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">הסטודיו</span>
-          <h2>עצבו את המוצר שלכם</h2>
-        </div>
-
-        <div class="studio">
-          <div class="studio__controls">
-            <div class="field">
-              <label class="field__label">1. בחרו מוצר</label>
-              <div class="chips" id="productChips"></div>
-            </div>
-
-            <div class="field">
-              <label class="field__label">2. איך מתחילים?</label>
-              <div class="mode">
-                <button class="mode__card active" data-mode="upload">
-                  <span class="mode__icon">⬆</span>
-                  <strong>העלאת תמונה</strong>
-                  <small>JPG או PNG, תמונה בהירה וחדה</small>
-                </button>
-                <button class="mode__card" data-mode="idea">
-                  <span class="mode__icon">✦</span>
-                  <strong>יש לי רעיון</strong>
-                  <small>תארו במילים ואנחנו ניצור</small>
-                </button>
-              </div>
-              <div class="mode__panel" id="panelUpload">
-                <label class="upload">
-                  <input type="file" accept="image/*" id="fileInput">
-                  <span id="uploadLabel">לחצו לבחירת תמונה</span>
-                </label>
-              </div>
-              <div class="mode__panel hidden" id="panelIdea">
-                <textarea id="ideaInput" rows="3" placeholder="לדוגמה: עלי זית ולימונים בגווני ירוק וצהוב רך"></textarea>
-                <button class="btn btn--small" id="ideaBtn">צרו עיצוב</button>
-              </div>
-            </div>
-
-            <div class="field">
-              <label class="field__label">3. בחרו סגנון</label>
-              <div class="chips" id="styleChips"></div>
-            </div>
-          </div>
-
-          <div class="studio__preview">
-            <div class="preview" id="preview"></div>
-            <div class="order">
-              <div class="order__row">
-                <span id="orderName">—</span>
-                <strong id="orderPrice">—</strong>
-              </div>
-              <div class="order__row">
-                <select id="sizeSelect"></select>
-                <div class="qty">
-                  <button id="qtyMinus" aria-label="פחות">−</button>
-                  <span id="qty">1</span>
-                  <button id="qtyPlus" aria-label="יותר">+</button>
-                </div>
-              </div>
-              <a class="btn btn--block" id="orderBtn" target="_blank" rel="noopener">להזמנה בוואטסאפ</a>
-              <p class="note">התצוגה המקדימה היא הדמיה. לפני ההדפסה נשלח לכם קובץ סופי לאישור.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GIFTS -->
     <section class="section section--dark" id="gifts">
       <div class="container gifts">
         <div>
           <span class="eyebrow eyebrow--light">מתנות</span>
           <h2>המתנה שאין לאף אחד אחר</h2>
           <p>ספל עם הנכדים לסבתא, שמיכה עם הכלב לבני הזוג, או סט מגבות לבית חדש. מתנה אישית שנכנסת לשגרה של הבית.</p>
-          <a href="#studio" class="btn btn--light">לעצב מתנה</a>
+          <a href="product.html?id=522" class="btn btn--light">לעצב שמיכה במתנה</a>
         </div>
-        <div class="gifts__visual" id="giftVisual"></div>
+        <img class="gifts__img" src="img/products/522-3.jpg" alt="שמיכת קטיפה מודפסת">
       </div>
     </section>
 
-    <!-- FAQ -->
     <section class="section" id="faq">
       <div class="container container--narrow">
         <div class="section__head">
           <span class="eyebrow">שאלות נפוצות</span>
           <h2>יש שאלות? יש תשובות</h2>
         </div>
-        <details><summary>התצוגה המקדימה באמת בחינם?</summary><p>כן. אפשר לנסות כמה עיצובים שרוצים ומשלמים רק על מה שמזמינים.</p></details>
-        <details><summary>כמה זמן לוקח המשלוח?</summary><p>כל מוצר מודפס במיוחד בשבילכם. ההכנה לוקחת 3–5 ימי עסקים ועוד 2–4 ימי משלוח.</p></details>
-        <details><summary>איזו תמונה מתאימה הכי טוב?</summary><p>תמונה חדה ומוארת ברזולוציה גבוהה. צילום מהטלפון בדרך כלל מספיק.</p></details>
-        <details><summary>אפשר לכבס את המגבות והמצעים?</summary><p>כן. ההדפסה עמידה בכביסה ב-30–40 מעלות בלי שהצבעים דוהים.</p></details>
-        <details><summary>מה אם לא אהבתי?</summary><p>לפני ההדפסה אתם מאשרים קובץ סופי. אם יש פגם במוצר, נחליף אותו בלי שאלות.</p></details>
+        <details><summary>התצוגה המקדימה באמת בחינם?</summary><p>כן. אפשר לנסות כמה עיצובים שרוצים, ומשלמים רק על מה שמזמינים.</p></details>
+        <details><summary>כמה זמן לוקח עד שהמוצר מגיע?</summary><p>כל מוצר מודפס במיוחד בשבילכם אצל שותפי ההדפסה שלנו בחו״ל. הייצור לוקח 1–4 ימי עסקים, והמשלוח לישראל לוקח 10–30 ימי עסקים. בסך הכול זה בדרך כלל 2 עד 6 שבועות. כל הפרטים בעמוד <a href="shipping.html">משלוחים וזמני אספקה</a>.</p></details>
+        <details><summary>כמה עולה המשלוח?</summary><p>המשלוח כלול במחיר של כל מוצר, אין תוספת בקופה.</p></details>
+        <details><summary>איזו תמונה מתאימה הכי טוב?</summary><p>תמונה חדה ומוארת ברזולוציה גבוהה. צילום מטלפון חדש בדרך כלל מספיק. לפני ההדפסה נשלח לכם קובץ סופי לאישור.</p></details>
+        <details><summary>אפשר לבטל או להחזיר?</summary><p>כל מוצר מיוצר במיוחד לפי העיצוב שלכם, ולכן אחרי שהייצור מתחיל אי אפשר לבטל. עד אז אפשר לבטל בלי עלות. אם מוצר מגיע פגום או שונה ממה שאישרתם, נדפיס מחדש או נחזיר את הכסף. פרטים בעמוד <a href="returns.html">ביטולים והחזרות</a>.</p></details>
+        <details><summary>הצבעים יהיו בדיוק כמו במסך?</summary><p>ההדפסה עזה וחדה, אבל ייתכנו הבדלים קלים בגוון בין המסך לבד או לקרמיקה. המידות עשויות לסטות בכמה סנטימטרים.</p></details>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div>
-        <a href="#" class="logo">Studio <span>Bayit</span></a>
-        <p>מוצרים לבית בעיצוב אישי</p>
-      </div>
-      <div class="footer__links">
-        <a href="#how">איך זה עובד</a>
-        <a href="#faq">משלוחים והחזרות</a>
-        <a href="#faq">תקנון</a>
-        <a href="#faq">נגישות</a>
-      </div>
-    </div>
-    <div class="container footer__copy">© 2026 Studio Bayit. כל הזכויות שמורות.</div>
-  </footer>
+  <div id="siteFooter"></div>
 
-  <script src="app.js"></script>
+  <script src="data/products.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const catCover = { mugs: 478, rugs: 438, towels: 797, bedding: 296, pillows: 220, blankets: 1626, more: 235 };
+      $("#catTiles").innerHTML = Object.entries(CATEGORIES).map(([k, name]) =>
+        `<button class="cat" data-cat="${k}"><img src="${coverOf(productById(catCover[k]))}" alt="" loading="lazy"><span>${name}</span></button>`).join("");
+
+      const filters = { all: "הכול", ...CATEGORIES };
+      $("#filters").innerHTML = Object.entries(filters).map(([k, n]) =>
+        `<button class="chip" role="tab" data-cat="${k}">${n}</button>`).join("");
+
+      function show(cat) {
+        $$("#filters .chip").forEach((c) => { const on = c.dataset.cat === cat; c.classList.toggle("active", on); c.setAttribute("aria-selected", on); });
+        const list = PRODUCTS.filter((p) => cat === "all" || p.cat === cat);
+        $("#productGrid").innerHTML = list.map((p) => `
+          <a class="card" href="product.html?id=${p.id}">
+            <div class="card__img"><img src="${coverOf(p)}" alt="${esc(p.name)}" loading="lazy"><img class="card__alt" src="${mockOf(p)}" alt="" loading="lazy"></div>
+            <div class="card__body"><h3>${esc(p.name)}</h3><span>החל מ-${fmt(p.from)}</span></div>
+          </a>`).join("");
+      }
+      $$("#filters .chip").forEach((c) => c.addEventListener("click", () => show(c.dataset.cat)));
+      $$("#catTiles .cat").forEach((c) => c.addEventListener("click", () => { show(c.dataset.cat); $("#shop").scrollIntoView({ behavior: "smooth" }); }));
+      show("all");
+    });
+  </script>
 </body>
 </html>

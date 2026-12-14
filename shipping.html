@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>משלוחים וזמני אספקה | Studio Bayit</title>
+  <meta name="description" content="זמני ייצור ומשלוח לכל מוצר, עלויות משלוח ומעקב הזמנות.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="siteHeader"></div>
+  <main id="main" class="section section--top">
+    <article class="container container--narrow doc">
+      <h1>משלוחים וזמני אספקה</h1>
+      <p class="updated">עודכן לאחרונה: <span data-site="updated"></span></p>
+
+      <div class="box"><strong>בקצרה:</strong> המשלוח עד הבית כלול במחיר של כל מוצר. כל פריט מודפס במיוחד בשבילכם, ובדרך כלל מגיע תוך <strong>2 עד 6 שבועות</strong> מאישור העיצוב.</div>
+
+      <h2>איך זה עובד</h2>
+      <p>המוצרים שלנו מיוצרים לפי הזמנה אצל שותפי הדפסה מקצועיים, בעיקר בארצות הברית, דרך הפלטפורמה Printify. אין לנו מלאי: כל ספל, שטיח או שמיכה מודפסים רק אחרי שאישרתם את העיצוב הסופי, וזה מה שמאפשר עיצוב אישי לגמרי.</p>
+      <ol>
+        <li><strong>אישור עיצוב ותשלום:</strong> אחרי ההזמנה נשלח לכם קובץ סופי לאישור, בדרך כלל תוך יום עסקים.</li>
+        <li><strong>ייצור:</strong> 1–4 ימי עסקים מרגע האישור, לפי המוצר.</li>
+        <li><strong>משלוח לישראל:</strong> 10–30 ימי עסקים, משלוח רגיל עם מספר מעקב.</li>
+      </ol>
+
+      <h2>זמני אספקה לפי מוצר</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>מוצר</th><th>ייצור (ימי עסקים)</th><th>משלוח לישראל (ימי עסקים)</th><th>עלות משלוח</th></tr></thead>
+        <tbody id="shipTable"></tbody>
+      </table></div>
+      <p class="small muted">הזמנים הם הערכה של שותפי ההדפסה והמשלוח. בתקופות עמוסות, כמו חגים וסוף השנה, ייתכנו עיכובים.</p>
+
+      <h2>מעקב אחרי המשלוח</h2>
+      <p>כשהחבילה יוצאת נשלח לכם מספר מעקב בוואטסאפ או במייל. אפשר לעקוב בדואר ישראל או באתר חברת השילוח.</p>
+
+      <h2>כתובת למשלוח</h2>
+      <p>חשוב למסור כתובת מלאה ומדויקת, כולל מספר דירה ומיקוד, וטלפון זמין. חבילה שחוזרת בגלל כתובת שגויה תישלח שוב רק בתשלום על המשלוח החוזר.</p>
+
+      <h2>מסים ומכס</h2>
+      <p>המשלוחים מגיעים מחו״ל. ברוב ההזמנות הפרטיות לא נגבים מסים, אבל לפי הדין בישראל ייתכנו מסי יבוא על משלוחים מעל סף הפטור. אם נגלה שהזמנה שלכם צפויה לחייב מסים, נודיע לכם לפני שהיא נשלחת.</p>
+
+      <h2>משלוח שאבד או התעכב</h2>
+      <p>אם עברו 35 ימי עסקים מאישור העיצוב והחבילה לא הגיעה, פנו אלינו. נבדוק מול חברת השילוח, ואם המשלוח אבד נדפיס ונשלח אותו שוב בלי עלות.</p>
+
+      <h2>שאלות?</h2>
+      <p>כתבו לנו בוואטסאפ או במייל <span data-site="email"></span>.</p>
+
+    </article>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="data/products.js"></script>
+  <script src="js/common.js"></script>
+  <script>document.addEventListener("DOMContentLoaded",()=>{$("#shipTable").innerHTML=PRODUCTS.map(p=>`<tr><td><a href="product.html?id=${p.id}">${esc(p.name)}</a></td><td>1–${Math.max(1,Math.ceil(p.prod_days)+1)}</td><td>${p.ship_days[0]}–${p.ship_days[1]}</td><td>כלול במחיר</td></tr>`).join("")});</script>
+</body>
+</html>
